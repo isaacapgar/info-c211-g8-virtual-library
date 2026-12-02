@@ -29,9 +29,8 @@ Isaac's window stub has two constructors, attributes, getters/setters, method
 comments, and placeholders for GUI construction and model integration.
 It compiles independently while the team agrees the model interfaces. Keren's
 Library stub depends on Drew's pending Book class, so the complete team source
-set is not yet ready to compile. The final catalog data structure must also be
-checked against the course's array or linked-list requirement; the current
-Library stub uses ArrayList.
+set is not yet ready to compile. Keren's ArrayList catalog is permitted by the
+project overview, which explicitly allows ArrayList and Arrays.
 
 To compile Isaac's stub with JDK 8 or later:
 
@@ -51,7 +50,6 @@ individual contributions, and do not replace their required Phase 2 uploads.
 
 - Confirm Drew's `Book` assignment and have Drew upload his own stub.
 - Agree the `Book` and `Library` method interfaces before integration.
-- Confirm the final catalog data structure satisfies the project requirements.
 - Review the complete team checkpoint before submitting the repository link.
 
 Keren's source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
