@@ -16,7 +16,7 @@ and screenshots.
 | --- | --- | --- |
 | `LibraryWindow` | Isaac Apgar (`isaacapgar`) | Swing window, catalog display, and search/add/checkout/return controls. Isaac's Phase 2 stub is in `src/virtuallibrary/LibraryWindow.java`. |
 | `Library` | Keren Binderman (`kbinderman123`) | Catalog, searching, checkout, and return operations. Keren accepted this class on November 23 and uploaded her stub to her fork's `phase-2` branch on December 1. Her original commits are merged here; the unchanged stub is in `src/virtuallibrary/Library.java`. |
-| `Book` | Drew McCarty (`drewmccarty11`), proposed | Title, author, catalog identifier, and checkout status. Drew joined the current team and provided his GitHub username on December 2; his confirmation of this class and his own stub upload are pending. |
+| `Book` | Drew McCarty (`drewmccarty11`) | Title, author, catalog identifier, and checkout status. Drew accepted the invitation and uploaded his class on December 2 in commits `eca89e2` and `50860da`; it is in `src/virtuallibrary/Book.java`. |
 
 Each member must create and upload their own class stub from their own GitHub
 account. No teammate contributions are attributed before their actual upload
@@ -27,15 +27,14 @@ is available. The current team is Isaac, Keren, and Drew.
 The default branch contains the Phase 2 work, not a finished application.
 Isaac's window stub has two constructors, attributes, getters/setters, method
 comments, and placeholders for GUI construction and model integration.
-It compiles independently while the team agrees the model interfaces. Keren's
-Library stub depends on Drew's pending Book class, so the complete team source
-set is not yet ready to compile. Keren's ArrayList catalog is permitted by the
+All three team classes compile together. The Library operations and window
+integration remain placeholders for the final implementation. Keren's ArrayList catalog is permitted by the
 project overview, which explicitly allows ArrayList and Arrays.
 
-To compile Isaac's stub with JDK 8 or later:
+To compile the Phase 2 checkpoint with JDK 8 or later:
 
 ```text
-javac -d build src/virtuallibrary/LibraryWindow.java
+javac -d build src/virtuallibrary/*.java
 java -cp build virtuallibrary.LibraryWindow
 ```
 
@@ -48,14 +47,19 @@ individual contributions, and do not replace their required Phase 2 uploads.
 
 ## Remaining team work
 
-- Confirm Drew's `Book` assignment and have Drew upload his own stub.
-- Agree the `Book` and `Library` method interfaces before integration.
-- Review the complete team checkpoint before submitting the repository link.
+- Keren completes the operations in her `Library` class.
+- Agree how to represent readers and book borrowers for the five-book loan limit.
+- Connect Isaac's implemented interface to the team model and test the final application.
+
+Isaac's implemented UI, runnable preview, tests, and integration notes are on
+[`isaac/final-ui-2026-12-02`](https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/isaac/final-ui-2026-12-02).
+That preview uses a temporary catalog fixture; it is not the finished team application.
 
 Keren's source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
 Her commits `b7104da` and `d4836ef` are preserved. Isaac moved her unchanged file
 into the matching Java package directory after merging it. Write-access
-invitations to Keren and Drew were sent December 2 and await acceptance.
+invitations to Keren and Drew were sent December 2. Both have Write access,
+verified December 9. All three members' genuine Phase 2 uploads are present.
 
 Phase 2 is due December 4. The final project is due December 17; each member must
 also submit an individual description of the project and their actual contributions.
