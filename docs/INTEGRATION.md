@@ -13,8 +13,11 @@ Keren's catalog directly.
 - Keren's actual `Library` stub has name/address properties, `ArrayList<Book>`
   catalog accessors, `addBook(Book)`, `searchBooks(String)`, `checkoutBook(Book)`,
   and `returnBook(Book)`. Its action methods are still placeholders.
-- Drew's own `Book` class is not available yet. No constructor/getter names have
-  been assumed in executable production integration code.
+- Drew uploaded his own `Book` class on December 2, in commits `eca89e2` and
+  `50860da`. These original commits are merged into this branch. Its constructor
+  is `Book(String title, String author, String catalogId)`. It exposes `getTitle`,
+  `getAuthor`, `getCatalogId`, `isCheckedOut`, and the corresponding setters.
+  It records availability as a boolean; it does not store a borrower name.
 - The preview fixture is Isaac's testing aid in a separate `preview` directory.
   `BookRow` is only an immutable display snapshot, not a replacement Book class.
 
@@ -27,7 +30,7 @@ Keren's existing methods or to change Drew's eventual implementation.
 | UI operation | Mapping / decision still required |
 | --- | --- |
 | `searchBooks(query)` | Call Keren's search, then convert each real Book into a BookRow with ID, title, author, and borrower. Confirm empty-query behavior and case-insensitive title/author/ID matching. |
-| `addBook(id,title,author)` | Construct a real Book using Drew's agreed constructor, validate unique IDs, and call Keren's `addBook(Book)`. |
+| `addBook(id,title,author)` | Construct `new Book(title, author, id)`, validate unique IDs, and call Keren's `addBook(Book)`. |
 | `checkoutBook(id,reader)` | Resolve the stable ID to the real Book. Validate reader, availability, and per-reader limit, then use the team's checkout operation. Keren's current method does not yet accept a reader. |
 | `returnBook(id,reader)` | Resolve ID and validate the current borrower before calling the team's return operation. |
 | `getAccounts()` / `addAccount(name)` | Team needs to decide where reader accounts live. They are not present in the current Library stub. |
@@ -50,7 +53,8 @@ Contract expectations:
 
 ## Integration acceptance checks
 
-1. Have Drew and Keren upload their own final classes; preserve their commits.
+1. Drew's actual Book is present. Keren must finish her Library operations;
+   preserve her original commits when merging that work.
 2. Agree ID, borrower, account, and loan-limit responsibilities with the team.
 3. Implement a small production adapter using the real classes; do not rename
    a preview fixture to make it appear to be teammate work.
@@ -65,3 +69,14 @@ Contract expectations:
 The Phase 2 stub on main remains available independently of this development
 branch. No Canvas final-project submission should claim integration is complete
 while these dependencies remain open.
+
+## December 9 readiness check
+
+Both teammates now have Write access. The complete Phase 2 source compiles with
+Java 8 compatibility and warnings treated as errors. Isaac submitted the main
+repository URL to Canvas on December 9 at 5:28 PM Eastern (late).
+
+Run `scripts/check-team-model.ps1` to test the real classes without preview data.
+Its nonzero exit currently identifies unfinished Library behavior. This check
+must pass before packaging an integrated application; the independent UI test
+suite passing does not establish that the team model works.

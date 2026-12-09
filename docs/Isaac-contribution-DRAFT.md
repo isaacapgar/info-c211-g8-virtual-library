@@ -1,6 +1,6 @@
 # Individual contribution report - draft
 
-Isaac Apgar | G8 Virtual Library | December 2, 2026
+Isaac Apgar | G8 Virtual Library | Updated December 9, 2026
 
 This is a work-in-progress report, not the final submission. Update it after
 integrating the team's completed model classes and verifying the final JAR.
@@ -34,12 +34,16 @@ permits ArrayList. The interface is built with standard Swing components.
   and captured two preview screenshots. Wrote usage and integration documentation.
 - Located and merged Keren's original Library stub commits without changing
   her source content; moved the file into its matching Java package directory.
+- Merged Drew's original Book commits into the UI branch, verified the complete
+  Phase 2 compilation, updated the README, and submitted the checkpoint URL.
+- Added a separate readiness check against the actual team model. It confirms
+  Drew's constructor/getters and identifies unfinished Library behavior.
 
 ## Team contributions and remaining work
 
 Keren authored the Library stub in her own fork. Her original commits are
-preserved in the shared repository. Drew has been proposed for Book and must
-confirm the assignment and upload his own class. The team's Library operations,
+preserved in the shared repository. Drew uploaded his Book class on December 2;
+his original commits are preserved in this branch. The team's Library operations,
 reader/borrower model, and final adapter are not complete yet.
 
 My earlier exploratory prototype and current UI preview must not be credited

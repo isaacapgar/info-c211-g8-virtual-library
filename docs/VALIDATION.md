@@ -30,5 +30,12 @@ pass, so no manual search success is claimed. Search is covered by the automated
 Swing test. Desktop input was stopped after focus changed to another application.
 
 Limits: preview fixtures are not the final Book/Library implementation. The build
-intentionally excludes Keren's unfinished Library stub and the missing Drew Book.
+intentionally excludes Keren's unfinished Library stub and Drew's real Book.
 Final integration and real model acceptance tests remain outstanding.
+
+December 9 refresh: merged Drew's original commits into this branch. The UI
+build again passes all 56 checks. `check-team-model.ps1` compiles the actual Book
+and Library and reports one passing constructor/getter check and six pending
+Library checks (add, title search, author search, empty search, checkout, return).
+That script intentionally exits unsuccessfully while those methods are stubs.
+No replacement implementation has been attributed to Keren or Drew.
