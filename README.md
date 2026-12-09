@@ -14,9 +14,9 @@ and screenshots.
 
 | Class | Responsible team member | Responsibility and status |
 | --- | --- | --- |
-| `LibraryWindow` | Isaac Apgar (`isaacapgar`) | Swing window, catalog display, and search/add/checkout/return controls. Isaac's Phase 2 stub is in `src/virtuallibrary/LibraryWindow.java`. |
+| `LibraryWindow` | Isaac Apgar (`isaacapgar`) | Swing window, catalog display, and search/add/checkout/return controls. Isaac's implemented UI is on this branch; the Phase 2 stub remains on main at `src/virtuallibrary/LibraryWindow.java`. |
 | `Library` | Keren Binderman (`kbinderman123`) | Catalog, searching, checkout, and return operations. Keren accepted this class on November 23 and uploaded her stub to her fork's `phase-2` branch on December 1. Her original commits are merged here; the unchanged stub is in `src/virtuallibrary/Library.java`. |
-| `Book` | Drew McCarty (`drewmccarty11`), proposed | Title, author, catalog identifier, and checkout status. Drew joined the current team and provided his GitHub username on December 2; his confirmation of this class and his own stub upload are pending. |
+| `Book` | Drew McCarty (`drewmccarty11`) | Title, author, catalog identifier, and checkout status. Drew accepted the invitation and uploaded his class on December 2 in commits `eca89e2` and `50860da`; it is in `src/virtuallibrary/Book.java`. |
 
 Each member must create and upload their own class stub from their own GitHub
 account. No teammate contributions are attributed before their actual upload
@@ -26,7 +26,7 @@ is available. The current team is Isaac, Keren, and Drew.
 
 This branch, `isaac/final-ui-2026-12-02`, develops Isaac's graphical interface.
 `main` retains the team's Phase 2 checkpoint. This is not the completed team
-project: Drew's Book upload and Keren's model implementation remain pending.
+project: Drew's actual Book is now merged; Keren's Library operations remain pending.
 
 The interface supports reader creation/selection, title/author/ID search,
 sortable read-only catalog rows, book creation, checkout, return, loan counts,
@@ -96,9 +96,9 @@ individual contributions, and do not replace their required Phase 2 uploads.
 
 ## Remaining team work
 
-- Confirm Drew's `Book` assignment and have Drew upload his own stub.
+- Complete Keren's Library operation methods.
 - Agree the `Book` and `Library` method interfaces before integration.
-- Review the complete team checkpoint before submitting the repository link.
+- Phase 2 was compiled and submitted December 9; retain the checkpoint on main.
 - Implement the final model adapter, verify the real account/loan rules, and run
   the integrated application tests. Keren's ArrayList is explicitly allowed by
   the project overview.
@@ -108,8 +108,10 @@ individual contributions, and do not replace their required Phase 2 uploads.
 Keren's source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
 Her commits `b7104da` and `d4836ef` are preserved. Isaac moved her unchanged file
 into the matching Java package directory after merging it. Write-access
-invitations to Keren and Drew were sent December 2 and await acceptance.
+invitations to Keren and Drew were sent December 2. Both have Write access,
+verified December 9. All three members' genuine Phase 2 uploads are present.
 
 Phase 2 is due December 4. The final project is due December 17; each member must
 also submit an individual description of the project and their actual contributions.
+
 
