@@ -55,7 +55,6 @@ Isaac's implemented UI, runnable preview, tests, and integration notes are on
 That preview uses a temporary catalog fixture; it is not the finished team application.
 
 Keren's stub source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
-Keren's final source branch: [https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/keren/final-library]
 Her commits are preserved. Isaac moved her unchanged file
 into the matching Java package directory after merging it. 
 Keren's final source branch: [https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/keren/final-library]
