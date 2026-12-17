@@ -15,7 +15,7 @@ and screenshots.
 | Class | Responsible team member | Responsibility and status |
 | --- | --- | --- |
 | `LibraryWindow` | Isaac Apgar (`isaacapgar`) | Swing window, catalog display, and search/add/checkout/return controls. Isaac's Phase 2 stub is in `src/virtuallibrary/LibraryWindow.java`. |
-| `Library` | Keren Binderman (`kbinderman123`) | Catalog, searching, checkout, and return operations. Keren accepted this class on November 23 and uploaded her stub to her fork's `phase-2` branch on December 1. Her original commits are merged here; the unchanged stub is in `src/virtuallibrary/Library.java`. |
+| `Library` | Keren Binderman (`kbinderman123`) | Catalog, searching, checkout, and return operations. Keren accepted this class on November 23 and uploaded her stub to her fork's `phase-2` branch on December 1. Her original commits are merged here; the unchanged stub is in `src/virtuallibrary/Library.java`. On December 13, Keren merged for finished branch to main containing all the Library functions as well as new functions to help monitor a "books borrowed" record and book-borrow limut on individual readers. |
 | `Book` | Drew McCarty (`drewmccarty11`) | Title, author, catalog identifier, and checkout status. Drew accepted the invitation and uploaded his class on December 2 in commits `eca89e2` and `50860da`; it is in `src/virtuallibrary/Book.java`. |
 
 Each member must create and upload their own class stub from their own GitHub
@@ -47,7 +47,6 @@ individual contributions, and do not replace their required Phase 2 uploads.
 
 ## Remaining team work
 
-- Keren completes the operations in her `Library` class.
 - Agree how to represent readers and book borrowers for the five-book loan limit.
 - Connect Isaac's implemented interface to the team model and test the final application.
 
@@ -55,11 +54,12 @@ Isaac's implemented UI, runnable preview, tests, and integration notes are on
 [`isaac/final-ui-2026-12-02`](https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/isaac/final-ui-2026-12-02).
 That preview uses a temporary catalog fixture; it is not the finished team application.
 
-Keren's source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
-Her commits `b7104da` and `d4836ef` are preserved. Isaac moved her unchanged file
-into the matching Java package directory after merging it. Write-access
-invitations to Keren and Drew were sent December 2. Both have Write access,
-verified December 9. All three members' genuine Phase 2 uploads are present.
+Keren's stub source branch: [kbinderman123/phase-2](https://github.com/kbinderman123/info-c211-g8-virtual-library/tree/phase-2).
+Keren's final source branch: [https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/keren/final-library]
+Her commits are preserved. Isaac moved her unchanged file
+into the matching Java package directory after merging it. 
+Keren's final source branch: [https://github.com/isaacapgar/info-c211-g8-virtual-library/tree/keren/final-library]
+Keren merged her branch into main. 
 
 Phase 2 is due December 4. The final project is due December 17; each member must
 also submit an individual description of the project and their actual contributions.
