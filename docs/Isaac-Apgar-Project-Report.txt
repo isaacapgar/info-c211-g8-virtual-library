@@ -1,0 +1,36 @@
+G8 Virtual Library
+Isaac Apgar | INFO-C211 Programming 2 | Fall 2026
+https://github.com/isaacapgar/info-c211-g8-virtual-library
+
+Our project
+
+We built a Java desktop app that lets a reader search a library catalog,
+add books, check them out and return them. Each copy has its own catalog
+ID, so the library can tell two copies of the same title apart. The app
+keeps the records in memory for one session.
+
+Drew McCarty's Book class stores the title, author, ID and checkout status.
+Keren Binderman's Library class keeps the books in an ArrayList and uses
+a HashMap to track each reader's loans. It limits each reader to five
+books and checks that the reader returning a book actually borrowed it.
+
+My contribution
+
+I set up our shared repository and coordinated the division of work with
+the group. My part was the Swing interface and the code that connects it
+to Book and Library. LibraryWindow displays the catalog, reader list and
+loan count. It also provides the search, add, checkout and return controls.
+LibraryCatalog validates reader names and catalog IDs and gets the current
+borrower for each row from the library's loan records.
+
+One issue I had to handle was sorting. When someone sorts the table by
+title, the first row can point to a different book than the first entry
+in the catalog. The window converts the selected row back to its catalog
+ID before changing a loan. That also keeps the right book selected when
+the table refreshes.
+
+I included a test for that case along with checks for duplicate IDs,
+invalid entries, the five-book limit and returns by the wrong reader.
+The integrated app passed 64 checks. I also packaged the executable JAR,
+verified checkout and return in the running app and included the catalog
+and checkout views in the README.

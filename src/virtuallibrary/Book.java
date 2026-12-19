@@ -1,8 +1,8 @@
 /*
-- Project: Virtual Library
-- Author: Drew
+- Project: G8 Virtual Library
+- Author: Drew McCarty
 - Date: December 2, 2026
-- Description: Stub of the Book class. Holds book details (title, author,
+- Description: Holds book details (title, author,
 - catalog identifier) and checkout status for the library catalog.
  */
 

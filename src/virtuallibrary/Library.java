@@ -1,6 +1,6 @@
 /*
- * Project: Virtual Library
- * Author: Keren
+ * Project: G8 Virtual Library
+ * Author: Keren Binderman
  * Date: December 13, 2026
  * Description: The Library class. It holds the catalog of books and provides
  * search, checkout, and return operations. It also tracks each reader's
